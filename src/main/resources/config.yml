@@ -1,0 +1,6 @@
+range: 4.0
+damage: 8.0
+cone-angle: 140.0
+knockback: 0.6
+cooldown-ticks: 12
+hit-players: false
