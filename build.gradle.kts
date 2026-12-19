@@ -20,6 +20,12 @@ java {
 }
 
 tasks {
+    jar {
+        // Tells Paper/Leaf this plugin is already Mojang-mapped, so it skips remapping
+        manifest {
+            attributes("paperweight-mappings-namespace" to "mojang")
+        }
+    }
     processResources {
         filteringCharset = "UTF-8"
         filesMatching("plugin.yml") {
