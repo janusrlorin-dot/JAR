@@ -1,0 +1,12 @@
+name: SlashSword
+version: '${version}'
+main: com.example.slashsword.SlashSwordPlugin
+api-version: '1.21.11'
+description: A custom sword that slashes everything in front of you.
+permissions:
+  slashsword.give:
+    description: Lets you give yourself the sword and reload the config
+    default: op
+  slashsword.use:
+    description: Lets you use the sword's slash
+    default: true

@@ -1,0 +1,12 @@
+# How far in front of you the slash reaches (blocks)
+range: 4.0
+# Damage dealt to each target (2.0 = one heart)
+damage: 8.0
+# Width of the slash arc in degrees (360 = full circle around you)
+cone-angle: 140.0
+# Horizontal knockback strength
+knockback: 0.6
+# Time between slashes, in ticks (20 ticks = 1 second)
+cooldown-ticks: 12
+# Whether the slash can hurt other players
+hit-players: false
